@@ -1,0 +1,22 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "test-marketplace",
+  "owner": {
+    "name": "Test Marketplace",
+    "url": "https://github.com/tomikito/test-share-plugin-repo.git"
+  },
+  "description": "Shared Claude Code configuration",
+  "version": "0.1.0",
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "git-plugin",
+      "source": "git-plugin",
+      "displayName": "Git Plugin",
+      "description": "Git workflow rules for repositories: OCS/IGP Jira keys in branch names, commits and PR titles, base-branch and hotfix handling.",
+      "category": "development"
+    }
+  ]
+}

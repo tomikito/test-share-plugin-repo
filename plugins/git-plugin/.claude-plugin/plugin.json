@@ -1,0 +1,9 @@
+{
+  "name": "git-plugin",
+  "description": "Git workflow rules for repositories: Jira-keyed (OCS/IGP) branch names, commit messages and pull request titles, base-branch and hotfix handling, and README upkeep. Provides the git-worker skill.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Miki"
+  },
+  "repository": "https://github.com/tomikito/test-share-plugin-repo.git"
+}
